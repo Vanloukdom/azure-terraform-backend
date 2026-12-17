@@ -1,0 +1,22 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+.terraformrc
+terraform.rc
+
+# Variables locales
+*.tfvars
+!*.tfvars.example
+
+# Fichiers générés (propres à chaque compte Azure)
+generated/
+
+# Le lock file des providers EST versionné : .terraform.lock.hcl
+
+.DS_Store
+.vscode/
+.idea/

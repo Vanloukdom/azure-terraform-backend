@@ -1,0 +1,11 @@
+# Copier en terraform.tfvars (ignoré par Git) puis adapter.
+
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "francecentral"
+
+# Une entrée par couche Terraform qui utilisera ce backend.
+# Pour un nouveau projet, préférer une clé préfixée : "mon-projet/infra.tfstate"
+state_keys = {
+  "01-azure-infra"   = "01-azure-infra.tfstate"
+  "02-databricks-uc" = "02-databricks-uc.tfstate"
+}
