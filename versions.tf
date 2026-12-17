@@ -24,7 +24,7 @@ terraform {
   #   Ensuite    : décommenter le bloc, puis
   #                terraform init -backend-config=generated/backend-self.hcl -migrate-state
   # ---------------------------------------------------------------------------
-  # backend "azurerm" {}
+  backend "azurerm" {}
 }
 
 provider "azurerm" {
